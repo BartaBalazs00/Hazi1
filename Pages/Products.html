@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termékek - Könyv Központ</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../style.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="products-container">
+        <nav class="navigation">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html"><i class="bi bi-book"></i> Könyv Központ</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html"><i class="bi bi-house"></i> Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="products.html"><i class="bi bi-bag"></i> Products</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="bi bi-cart"></i> Cart</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="bi bi-person-plus"></i> Sign up</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </nav>
+        
+        <div class="products-hero">
+            <h2>Könyv Kínálatunk</h2>
+            <p>Válogatott könyvek minden műfajban</p>
+        </div>
+        
+        <main class="products-content">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://marvin.bline.hu/product_images/1386/B1408537.JPG" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és a bölcsek köve</h5>
+                            <p class="card-text">8.500 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://marvin.bline.hu/product_images/160/B8074.JPG" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és a titkok kamrája</h5>
+                            <p class="card-text">6.200 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://marvin.bline.hu/product_images/1107/B75449.JPG" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és az azkabani fogoly</h5>
+                            <p class="card-text">4.800 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://s02.static.libri.hu/cover/a6/9/716046_4.jpg" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és a tűz serlege</h5>
+                            <p class="card-text">9.400 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://marvin.bline.hu/product_images/996/B100016.JPG" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és a főnix rendje</h5>
+                            <p class="card-text">12.300 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://marvin.bline.hu/product_images/548/B1261277.JPG" class="card-img-top" alt="Fantasy könyv" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Harry potter és a félvér herceg</h5>
+                            <p class="card-text">7.600 Ft + ÁFA</p>
+                            <p class="text-muted small">J. K. Rowling</p>
+                            <input type="number" class="form-control mb-2" placeholder="db" min="1" value="1">
+                            <button class="btn btn-success">Kosárba rak</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <div class="text-center">
+                <p>&copy; 2025 Könyv Központ - Termékek oldal</p>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-box-arrow-in-right"></i> Bejelentkezés</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Felhasználónév</label>
+                            <input type="text" class="form-control" id="username" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Jelszó</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                    <button type="button" class="btn btn-primary">Bejelentkezés</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>

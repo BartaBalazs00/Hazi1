@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Könyv Központ Webshop</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../style.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <nav class="navigation">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html"><i class="bi bi-book"></i> Könyv Központ</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html"><i class="bi bi-house"></i> Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="products.html"><i class="bi bi-bag"></i> Products</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="bi bi-cart"></i> Cart</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="bi bi-person-plus"></i> Sign up</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </nav>
+
+        <section class="hero-section">
+            <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center align-items-center" style="height: 300px; background: linear-gradient(45deg, #6B73FF, #000DFF);">
+                            <div class="text-center text-white">
+                                <h2>Bestseller Könyvek</h2>
+                                <p>Fedezze fel a legolvasottabb könyveinket!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center" style="height: 300px; background: linear-gradient(45deg, #FF9A9E, #FECFEF);">
+                            <div class="text-center text-dark">
+                                <h2>Klasszikus Irodalom</h2>
+                                <p>Az idők próbáját kiállt nagy művek gyűjteménye</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center" style="height: 300px; background: linear-gradient(45deg, #A8EDEA, #FED6E3);">
+                            <div class="text-center text-dark">
+                                <h2>Szakkönyvek</h2>
+                                <p>Minden ami a tanuláshoz és fejlődéshez kell</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <h5 class="mb-3">Kategóriák</h5>
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-heart me-2"></i>Romantikus regények</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-magic me-2"></i>Fantasy könyvek</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-search me-2"></i>Krimi regények</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-lightbulb me-2"></i>Szakkönyvek</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-person-hearts me-2"></i>Önfejlesztő könyvek</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="bi bi-gift me-2"></i>Ajándék könyvek</a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <h3>Üdvözöljük a Könyv Központban!</h3>
+            <p>Mi vagyunk Budapest vezető könyv specialistái. Több mint 10 éve szolgáljuk ki vásárlóinkat a legmagasabb minőségű könyvekkel és irodalmi művek választékával.</p>
+            
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="card product-card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-award"></i> Prémium minőség</h5>
+                            <p class="card-text">Csak a legmegbízhatóbb kiadóktól származó könyveket forgalmazunk.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card product-card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-truck"></i> Gyors szállítás</h5>
+                            <p class="card-text">24-48 óra alatt kézbesítjük megrendelését Budapesten belül.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <div class="card product-card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-headset"></i> Szakmai tanács</h5>
+                            <p class="card-text">Tapasztalt könyvtárosunk segít a legjobb választás meghozatalában.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card product-card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-shield-check"></i> Garancia</h5>
+                            <p class="card-text">Minden könyvünkre kiterjedt minőségi garanciát biztosítunk.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="row">
+                <div class="col-md-4">
+                    <h6>Elérhetőség</h6>
+                    <p><i class="bi bi-telephone"></i> +36 1 234 5678</p>
+                    <p><i class="bi bi-envelope"></i> info@konyvkozpont.hu</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <p class="footer-name">Barta Balázs</p>
+                    <p>&copy; 2025 Könyv Központ</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Hírlevél</h6>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Email cím">
+                        <button class="btn btn-primary" type="button">Feliratkozás</button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-box-arrow-in-right"></i> Bejelentkezés</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Felhasználónév</label>
+                            <input type="text" class="form-control" id="username" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Jelszó</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégse</button>
+                    <button type="button" class="btn btn-primary">Bejelentkezés</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
